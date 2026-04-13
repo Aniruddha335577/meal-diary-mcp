@@ -1,0 +1,16 @@
+version: 1
+name: meal-diary-mcp
+description: >-
+  Food diary text → structured meals, estimates, weekly summaries, and pattern flags (MCPize).
+runtime: python
+entry: src/meal_diary_mcp/server.py
+
+build:
+  install: uv sync --frozen --no-dev
+
+startCommand:
+  type: http
+  command: .venv/bin/python -m meal_diary_mcp.server
+
+configSchema:
+  source: code

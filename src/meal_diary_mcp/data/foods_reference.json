@@ -1,0 +1,156 @@
+{
+  "version": "1.0.0",
+  "unit": "per 100g edible portion unless noted",
+  "foods": [
+    {
+      "id": "rice_cooked_white",
+      "aliases": ["rice", "white rice", "steamed rice", "basmati rice", "jeera rice"],
+      "kcal_per_100g": 130,
+      "protein_g": 2.7,
+      "carbs_g": 28,
+      "fat_g": 0.3,
+      "default_portion_g": 150,
+      "source_note": "USDA FDC approximate cooked long-grain white rice"
+    },
+    {
+      "id": "roti",
+      "aliases": ["roti", "chapati", "phulka", "whole wheat roti"],
+      "kcal_per_100g": 297,
+      "protein_g": 11,
+      "carbs_g": 46,
+      "fat_g": 7,
+      "default_portion_g": 40,
+      "source_note": "Homestyle whole wheat flatbread, approximate per USDA chapati-style estimates"
+    },
+    {
+      "id": "dal_tadka",
+      "aliases": ["dal", "daal", "lentil curry", "masoor dal", "toor dal", "arhar dal"],
+      "kcal_per_100g": 120,
+      "protein_g": 6,
+      "carbs_g": 16,
+      "fat_g": 4,
+      "default_portion_g": 180,
+      "source_note": "Cooked lentil curry with modest oil — rough composite"
+    },
+    {
+      "id": "chicken_breast_grilled",
+      "aliases": ["chicken breast", "grilled chicken", "chicken"],
+      "kcal_per_100g": 165,
+      "protein_g": 31,
+      "carbs_g": 0,
+      "fat_g": 3.6,
+      "default_portion_g": 120,
+      "source_note": "USDA FDC chicken breast roasted"
+    },
+    {
+      "id": "egg_whole",
+      "aliases": ["egg", "eggs", "boiled egg", "omelette"],
+      "kcal_per_100g": 143,
+      "protein_g": 12.6,
+      "carbs_g": 0.7,
+      "fat_g": 9.5,
+      "default_portion_g": 50,
+      "source_note": "USDA FDC whole egg"
+    },
+    {
+      "id": "banana",
+      "aliases": ["banana"],
+      "kcal_per_100g": 89,
+      "protein_g": 1.1,
+      "carbs_g": 23,
+      "fat_g": 0.3,
+      "default_portion_g": 120,
+      "source_note": "USDA FDC raw banana"
+    },
+    {
+      "id": "oats_cooked",
+      "aliases": ["oats", "oatmeal", "porridge"],
+      "kcal_per_100g": 71,
+      "protein_g": 2.5,
+      "carbs_g": 12,
+      "fat_g": 1.4,
+      "default_portion_g": 240,
+      "source_note": "USDA FDC oatmeal cooked with water"
+    },
+    {
+      "id": "milk_2pct",
+      "aliases": ["milk", "chai", "tea with milk"],
+      "kcal_per_100g": 50,
+      "protein_g": 3.3,
+      "carbs_g": 4.8,
+      "fat_g": 2,
+      "default_portion_g": 200,
+      "source_note": "USDA FDC milk 2% — chai treated as mostly milk for rough estimate"
+    },
+    {
+      "id": "bread_white",
+      "aliases": ["bread", "toast", "sandwich bread"],
+      "kcal_per_100g": 265,
+      "protein_g": 9,
+      "carbs_g": 49,
+      "fat_g": 3.2,
+      "default_portion_g": 36,
+      "source_note": "USDA FDC white bread"
+    },
+    {
+      "id": "salad_mixed",
+      "aliases": ["salad", "green salad", "side salad"],
+      "kcal_per_100g": 25,
+      "protein_g": 2,
+      "carbs_g": 4,
+      "fat_g": 0.3,
+      "default_portion_g": 100,
+      "source_note": "Mixed greens approximate"
+    },
+    {
+      "id": "biryani",
+      "aliases": ["biryani", "chicken biryani", "veg biryani"],
+      "kcal_per_100g": 180,
+      "protein_g": 8,
+      "carbs_g": 24,
+      "fat_g": 6,
+      "default_portion_g": 300,
+      "source_note": "Composite rice dish with oil/spices — rough"
+    },
+    {
+      "id": "paneer",
+      "aliases": ["paneer", "cottage cheese indian"],
+      "kcal_per_100g": 265,
+      "protein_g": 18,
+      "carbs_g": 6,
+      "fat_g": 20,
+      "default_portion_g": 80,
+      "source_note": "Approximate paneer values — varies by recipe"
+    },
+    {
+      "id": "potato_boiled",
+      "aliases": ["potato", "potatoes", "aloo"],
+      "kcal_per_100g": 87,
+      "protein_g": 1.9,
+      "carbs_g": 20,
+      "fat_g": 0.1,
+      "default_portion_g": 150,
+      "source_note": "USDA FDC boiled potato"
+    },
+    {
+      "id": "yogurt_plain",
+      "aliases": ["yogurt", "curd", "dahi"],
+      "kcal_per_100g": 59,
+      "protein_g": 10,
+      "carbs_g": 3.6,
+      "fat_g": 0.4,
+      "default_portion_g": 150,
+      "source_note": "USDA FDC nonfat yogurt — dahi varies"
+    },
+    {
+      "id": "apple",
+      "aliases": ["apple"],
+      "kcal_per_100g": 52,
+      "protein_g": 0.3,
+      "carbs_g": 14,
+      "fat_g": 0.2,
+      "default_portion_g": 180,
+      "source_note": "USDA FDC raw apple with skin"
+    }
+  ]
+}
