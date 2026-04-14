@@ -126,7 +126,9 @@ def summarize_week(
     for name, cnt in common:
         md_lines.append(f"- {name}: {cnt}x")
     md_lines.append("")
-    md_lines.append("_Estimates use bundled reference data — not clinical._")
+    md_lines.append(
+        "_Estimates use bundled foods and optional Open Food Facts (when enabled) — not clinical._"
+    )
     markdown = "\n".join(md_lines)
 
     return {

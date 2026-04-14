@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "unit": "per 100g edible portion unless noted",
   "foods": [
     {
@@ -73,8 +73,25 @@
       "source_note": "USDA FDC oatmeal cooked with water"
     },
     {
+      "id": "chocolate_bar",
+      "aliases": [
+        "chocolate bar",
+        "candy bar",
+        "mars bar",
+        "mars",
+        "snickers",
+        "chocolate"
+      ],
+      "kcal_per_100g": 475,
+      "protein_g": 4.5,
+      "carbs_g": 60,
+      "fat_g": 23,
+      "default_portion_g": 51,
+      "source_note": "Typical filled chocolate bar — rough composite; use barcode or OFF fallback for a specific brand"
+    },
+    {
       "id": "milk_2pct",
-      "aliases": ["milk", "chai", "tea with milk"],
+      "aliases": ["milk", "chai", "tea with milk", "milk can", "canned milk"],
       "kcal_per_100g": 50,
       "protein_g": 3.3,
       "carbs_g": 4.8,

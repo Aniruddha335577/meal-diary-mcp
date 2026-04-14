@@ -1,9 +1,6 @@
-"""Pytest configuration and fixtures."""
+"""Pytest fixtures and defaults for meal-diary-mcp."""
 
-import pytest
+import os
 
-
-@pytest.fixture
-def sample_name() -> str:
-    """Sample name for testing."""
-    return "TestUser"
+# Avoid network calls during unit tests; integration can override before import.
+os.environ.setdefault("MEAL_DIARY_OFF_SEARCH_FALLBACK", "0")

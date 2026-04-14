@@ -84,9 +84,7 @@ class DevLoggingMiddleware(Middleware):
             params_str = ""
             if message:
                 with contextlib.suppress(Exception):
-                    params_str = (
-                        f" [dim]{truncate(json.dumps(message, default=str))}[/dim]"
-                    )
+                    params_str = f" [dim]{truncate(json.dumps(message, default=str))}[/dim]"
             console.print(f"[dim][{timestamp()}][/dim] [cyan]→[/cyan] {method}{params_str}")
 
         # Execute and time
@@ -117,9 +115,7 @@ class DevLoggingMiddleware(Middleware):
                         f"[dim][{timestamp()}][/dim] [green]✓[/green] tools/call ({latency})"
                     )
             except Exception:
-                console.print(
-                    f"[dim][{timestamp()}][/dim] [green]✓[/green] tools/call ({latency})"
-                )
+                console.print(f"[dim][{timestamp()}][/dim] [green]✓[/green] tools/call ({latency})")
         else:
             console.print(f"[dim][{timestamp()}][/dim] [green]✓[/green] {method} ({latency})")
 
@@ -134,6 +130,7 @@ mcp = FastMCP("meal-diary-mcp")
 
 # Add dev logging middleware
 mcp.add_middleware(DevLoggingMiddleware())
+
 
 # Health endpoint
 @mcp.custom_route("/health", methods=["GET"])

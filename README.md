@@ -39,7 +39,7 @@ Or: `make dev` / `make run` if you use the Makefile with `uv`.
 |------|-------------|
 | `parse_diary_text` | Split free-form diary into dated segments |
 | `structure_meals` | Map lines to meal types and item lists |
-| `estimate_day_totals` | Rough kcal + macros from structured day JSON |
+| `estimate_day_totals` | Rough kcal + macros from structured day JSON (bundled reference + optional OFF search fallback) |
 | `summarize_week` | Week rollup + markdown summary |
 | `flag_patterns` | Heuristic flags (e.g. skipped breakfast, low protein) |
 | `lookup_product_barcode` | Open Food Facts lookup (cached, optional) |
@@ -52,6 +52,7 @@ See `.env.example`. Optional:
 
 | Variable | Purpose |
 |----------|---------|
+| `MEAL_DIARY_OFF_SEARCH_FALLBACK` | When `1` (default), if a line does not match the bundled food list, try **Open Food Facts text search** and estimate from the first product with nutrition data. Set to `0` for offline-only estimates. |
 | `MEAL_DIARY_OFF_CACHE_DB` | SQLite path for Open Food Facts cache (default: user cache dir) |
 | `MEAL_DIARY_OFF_USER_AGENT` | Custom User-Agent for Open Food Facts |
 
